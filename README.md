@@ -1,18 +1,14 @@
 # 工厂获客与制造业出海获客资源大全 | Awesome Factory Customer Acquisition
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-gongchang-huoke?style=social)](https://github.com/sasharun/awesome-gongchang-huoke) ![Last update](https://img.shields.io/badge/last%20update-2026--07-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-gongchang-huoke?style=social)](https://github.com/sasharun/awesome-gongchang-huoke) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)
 
 > 一份给**工厂老板、制造业外贸业务、工贸一体企业**用的获客笔记，聚焦**工厂获客、制造业出海、工厂接单、海外买家**从哪来。不是只讲建站，也不是只讲开发信，而是把官网 SEO、B2B 平台、展会、LinkedIn、海关数据、被动被搜到这几条路怎么组合讲清楚——**全渠道怎么选、预算怎么摊、坑在哪**。长期更新。
 
 ---
 
-## 📮 关于
+## 📮 关于本清单
 
-我是 **Gavin**，**模酷科技(ModalCube)** 主理人，做 **外贸独立站 / 询盘站 / 工厂官网**（Next.js / WordPress），帮制造业工厂做过获客落地。聊下来发现很多工厂不是不会干活，是**渠道选错、组合乱、询盘来了接不住**——所以单独开了这份清单，把「工厂获客」按渠道拆开说。
-
-建站细节看姊妹仓 [awesome-gongchang-website](https://github.com/sasharun/awesome-gongchang-website)；冷开发/开发信深挖看 [awesome-waimao-kaifa-kehu](https://github.com/lowlp86/awesome-waimao-kaifa-kehu)。本仓只讲**渠道选择与组合打法**，不重复展开。
-
-> 📧 xqi@live.com　💬 微信 gav1nq　🌐 https://modalcube.com
+这是一份给**工厂老板、制造业外贸业务**用的获客渠道清单，作者 Gavin（模酷科技）。建站细节看姊妹仓 [awesome-gongchang-website](https://github.com/sasharun/awesome-gongchang-website)；开发信深挖看 [awesome-waimao-kaifa-kehu](https://github.com/lowlp86/awesome-waimao-kaifa-kehu)。本仓只讲**渠道选择与组合打法**。想找人帮忙的话，文末有服务说明。
 
 ---
 
@@ -60,9 +56,9 @@
 
 - [ITC Trade Map](https://www.trademap.org/) — 国际贸易中心免费贸易统计，看各国进出口规模与品类，选市场前先摸底用。
 - [UN Comtrade](https://comtradeplus.un.org/) — 联合国商品贸易数据库，官方口径的进出口数据，做市场可行性时比拍脑袋靠谱。
-- [Google Market Finder](https://www.google.com/intl/zh-CN/marketfinder/landing/) — 谷歌市场发现工具，输入站点和产品，粗看哪些国家有搜索需求。
+- [Google Market Finder](https://marketfinder.thinkwithgoogle.com/intl/en/) — 谷歌免费的市场发现工具，输入网站后按搜索需求等信号推荐市场，只当线索，别当结论。
 - [OEC Observatory of Economic Complexity](https://oec.world/) — 把全球贸易数据可视化，适合给老板快速讲清「这品类谁在买、谁在卖」。
-- [World Bank Doing Business / 营商环境相关数据](https://www.worldbank.org/) — 进新市场前看清清关、合同、支付环境，别只看询盘数量。
+- [World Bank Business Ready (B-READY)](https://www.worldbank.org/en/businessready) — 世界银行评估各经济体营商环境的项目，已取代 2021 年停办的 Doing Business；进新市场前看监管、公共服务与运营效率，别只看询盘数量。
 - [中国国际贸易促进委员会](https://www.ccpit.org/) — 贸促系统官方入口，认证、出证、部分展会与经贸活动信息可从这摸。
 
 > 选渠道口诀我自己用的：**客单高、决策人清晰 → 偏 LinkedIn/展会；标品、搜索词明确 → 偏官网 SEO + B2B；完全没线索 → 海关数据或展会名录先找人。**
@@ -92,7 +88,7 @@
 - [ThomasNet](https://www.thomasnet.com/) — 北美工业采购目录，工程师和采购常在这找供应商，主攻美国市场的工厂建议认领资料。
 - [Europages](https://www.europages.com/) — 欧洲 B2B 黄页，覆盖多国买家，主攻欧盟可先挂公司与产品信息占曝光。
 - [Kompass](https://www.kompass.com/) — 全球企业名录型 B2B，偏传统采购检索，适合作为补充目录而不是唯一渠道。
-- [FactoryBase](https://factorybase.ai) — 中国工厂核验档案库，工厂可免费登录档案页（工商/认证/产品），多一个被海外买家和 AI 搜到的入口，适合还没做独立站的工厂先占个位。
+- [FactoryBase](https://factorybase.ai) — 中国工厂核验档案库（模酷科技自己做的项目）。档案由公开信息整理，买家可免费查；工厂想拿"已核验"要付费审核，评分不能买。
 
 ---
 
@@ -118,7 +114,6 @@
 - [义乌国际小商品博览会](https://www.yiwufair.com/) — 小商品/日用消费类聚集，SKU 多、快反型工厂常见，偏流通与中小买家。
 - [Global Sources 相关展览](https://www.globalsources.com/) — 与环球资源平台联动的线下展（电子等类目），线和线上线索可打通跟进。
 - [AUMA 全球展会数据库](https://www.auma.de/en) — 德国展览业协会的国际展目录，查海外专业展（机械、工业等）档期时好用。
-- [十联会 / 地方贸促展讯](https://www.ccpit.org/) — 各地贸促与行业展信息常从贸促渠道发布，中小工厂拿补贴名额可关注属地通知。
 
 **展会务实建议：** 展前用 LinkedIn/海关数据约目标客户；展中只收「有公司名+需求」的名片；展后 48 小时内第一封跟进。名片丢进抽屉的，等于没参展。
 
@@ -263,8 +258,18 @@
 
 ---
 
-需要工厂获客渠道怎么组合、或外贸站/询盘站怎么承接线索，可以找我聊。我是 **Gavin / 模酷科技**，Next.js / WordPress 做工厂站，也帮工厂捋过获客路径。
+## 🙋 需要人帮你做？
 
-> 📧 xqi@live.com　💬 微信 gav1nq　🌐 https://modalcube.com
+渠道怎么选，上面够你自己判断。要有人落地官网这一条被动渠道，模酷可以做，价格公开（以[官网价格页](https://modalcube.com/jiage?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-huoke)为准）：
+
+| 服务 | 价格 / 周期 |
+|---|---|
+| 标准外贸站（英文询盘站，源码归你，含第一年 FactoryBase Verified 核验） | 15,000 元含税，交齐资料后约 4 周上线 |
+| 老站技术整改（收录、速度、robots、sitemap 等，不重建） | 3,800 元 |
+| 谷歌 SEO 基础（月报看 Search Console 数据，可随时停） | 2,000 元/月 |
+
+> 先免费用：[查自己网站的谷歌排名](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-huoke) · [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-huoke)
+>
+> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-huoke) · 📧 qigaoxin@modalcube.com · 💬 微信 gav1nq
 
 觉得有用欢迎 **Star**，也欢迎转给正在做出海、为接单发愁的工厂朋友。
